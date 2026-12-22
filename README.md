@@ -17,6 +17,9 @@
 
 <h1 align="center">Coolify n8n + Evolution API</h1>
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 <p align="center">
   Stack Docker Compose de n8n y Evolution API para despliegue robusto y seguro en Coolify, con servicios compartidos de PostgreSQL y Redis.
 </p>
